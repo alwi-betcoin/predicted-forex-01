@@ -1,0 +1,1 @@
+{"description":"Conservative live forex bot for make.fun predicted-forex-week-01 (paper trading on predicted.gg)","engines":{"node":">=22"},"name":"nusantara-carry-fx","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}
